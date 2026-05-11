@@ -1,0 +1,4 @@
+git init : Khởi tạo 1 repo local
+git add <file_name> : Thêm 1 file cụ thể vào danh sách commit
+git add . : Thêm toàn bộ file thay đổi/ file mới trong thư mục hiện tại  vào Staging
+git commit -m"message" : Add tất cả cái file có trong Staging vào repo hiện có

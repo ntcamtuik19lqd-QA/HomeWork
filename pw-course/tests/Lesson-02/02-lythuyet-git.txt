@@ -1,0 +1,24 @@
+
+a. Tạo 3 file: file1, file2, file3
+=> tạo ra 3 file nhưng folder chưa có git
+b. Chạy lệnh: git init
+=>Khởi tạo 1 repo local với :
+- Working dic : file1, file2, file3
+- Staging : null
+- repo: null
+c. Chạy lệnh: git commit -m"init project"
+=> git trả về lỗi: Nothing to commit
+d. Chạy lệnh: git add file1
+=> add file1 vào Staging
+có sự thay đổi với:
+- Working dic: file2,file3
+- Staging: file1
+- repo: null
+e. Chạy lệnh: git commit -m"add file1"
+=> đưa file1 vào repo
+có sự thay đổi với:
+- Working dic: file2,file3
+- Staging: null
+
+f. Chạy lệnh: git commit -m"add file"
+=> git trả về lỗi Nothing added to commit but untrack file present
