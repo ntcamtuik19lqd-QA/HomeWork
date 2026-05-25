@@ -1,0 +1,4 @@
+1.git commit --amend : dùng để chỉnh sửa commit gần nhất, commit cũ sẽ bị thay thế bằng commit mới
+2.git commit --amend -m "message":dùng để chỉnh sửa commit nhưng chỉ chỉnh sửa message , những nội dung khác vẫn được giữ nguyên
+3.git restore --staged<file>: dùng để remove file cụ thể ra khỏi vùng staging sau khi đã dùng git add .
+4.git reset HEAD~1: dùng để quay về commit trước đó 
