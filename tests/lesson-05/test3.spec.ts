@@ -14,7 +14,7 @@ test("exercise 3", async ({ page }) => {
   });
   await test.step("remove with the task have odd number ", async () => {
     for (let i = 1; i < 100; i += 2) {
-      page.once("dialog", (dialog) => {
+      page.on("dialog", (dialog) => {
         console.log(dialog.message());
         dialog.accept();
       });
